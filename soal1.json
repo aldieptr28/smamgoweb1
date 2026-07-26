@@ -1,0 +1,96 @@
+{
+  "c2array": true,
+  "size": [10, 7, 1],
+  "data": [
+    [
+      ["Perangkat keras (hardware) adalah komponen komputer yang memiliki ciri utama yaitu..."],
+      ["Tidak dapat dilihat secara langsung"],
+      ["Hanya berupa instruksi dan program"],
+      ["Dapat dilihat dan disentuh secara fisik"],
+      ["Hanya bekerja jika ada koneksi internet"],
+      ["c"],
+      ["Hardware memiliki ciri khas yang membedakannya dari software, yaitu bisa dilihat, diraba, dan disentuh secara langsung karena memiliki wujud fisik nyata seperti plastik, logam, atau silikon. Pelajari : Sub Materi 1 (Hardware) : Bagian 2"]
+    ],
+    [
+      ["Berikut ini yang merupakan contoh dari hardware input adalah..."],
+      ["Monitor dan Printer"],
+      ["Speaker dan Proyektor"],
+      ["Mouse dan Keyboard"],
+      ["HDD dan SSD"],
+      ["c"],
+      ["Hardware input adalah perangkat yang bertugas memasukkan data dari pengguna ke dalam komputer. Perangkat seperti mouse dan keyboard termasuk hardware input karena digunakan untuk memberi perintah ke komputer. Pelajari : Sub Materi 1 (Hardware) : Bagian 4.1"]
+    ],
+    [
+      ["Perhatikan daftar perangkat berikut:\n1. Scanner\n2. Printer\n3. Mikrofon\n4. Speaker\n\nManakah yang termasuk hardware input?"],
+      ["1 dan 2"],
+      ["2 dan 4"],
+      ["1 dan 3"],
+      ["3 dan 4"],
+      ["c"],
+      ["Hardware input adalah perangkat yang fungsinya memasukkan data ke komputer. Scanner memasukkan data berupa gambar/teks dari dokumen fisik, sedangkan mikrofon memasukkan data berupa suara/audio. Pelajari : Sub Materi 1 (Hardware) : Bagian 4.1"]
+    ],
+    [
+      ["Komponen komputer yang sering disebut sebagai 'otak komputer' karena bertugas mengontrol dan memproses semua instruksi adalah..."],
+      ["RAM"],
+      ["VGA"],
+      ["Harddisk"],
+      ["Prosesor (CPU)"],
+      ["d"],
+      ["CPU (Processor) merupakan pusat pengolah data yang mengendalikan seluruh proses kerja komputer — itulah mengapa ia sering disebut sebagai 'otak komputer'. CPU bekerja dengan siklus Fetch → Decode → Execute. Pelajari : Sub Materi 1 (Hardware) : Bagian 4.2"]
+    ],
+    [
+      ["RAM dalam sistem komputer berfungsi untuk..."],
+      ["Menyimpan data secara permanen meskipun komputer dimatikan"],
+      ["Mengolah dan memproses data grafis untuk ditampilkan ke monitor"],
+      ["Menyimpan data sementara yang sedang aktif digunakan saat komputer berjalan"],
+      ["Menghubungkan komputer ke jaringan internet"],
+      ["c"],
+      ["RAM (Random Access Memory) menyimpan data yang sedang aktif digunakan saat komputer berjalan. Sifatnya volatile artinya data akan hilang saat komputer dimatikan — berbeda dengan HDD/SSD yang menyimpan data secara permanen. Pelajari : Sub Materi 1 (Hardware) : Bagian 4.2"]
+    ],
+    [
+      ["Perbedaan utama antara HDD dan SSD yang paling tepat adalah..."],
+      ["HDD lebih cepat dan lebih mahal dibanding SSD"],
+      ["SSD menggunakan piringan magnetik, sedangkan HDD menggunakan chip memori"],
+      ["HDD dan SSD memiliki fungsi yang sama, namun SSD lebih cepat dan tahan guncangan"],
+      ["SSD hanya bisa menyimpan data sementara, sedangkan HDD permanen"],
+      ["c"],
+      ["HDD dan SSD sama-sama berfungsi sebagai tempat penyimpanan data permanen. Perbedaannya, SSD menggunakan chip memori flash sehingga lebih cepat dan lebih tahan terhadap guncangan dibanding HDD yang menggunakan piringan magnetik berputar. Pelajari : Sub Materi 1 (Hardware) : Bagian 4.3"]
+    ],
+    [
+      ["Sebuah sekolah ingin menampilkan materi pelajaran ke layar besar agar seluruh siswa di kelas dapat melihat dengan jelas. Perangkat hardware output yang paling tepat digunakan adalah..."],
+      ["Printer"],
+      ["Scanner"],
+      ["Speaker"],
+      ["Proyektor"],
+      ["d"],
+      ["Proyektor adalah hardware output yang dirancang untuk menampilkan gambar atau video ke layar besar atau dinding, sehingga cocok digunakan untuk kebutuhan presentasi di kelas agar seluruh siswa dapat melihat dengan jelas. Pelajari : Sub Materi 1 (Hardware) : Bagian 4.4"]
+    ],
+    [
+      ["Fungsi utama dari modem dalam sistem komputer adalah..."],
+      ["Mencetak dokumen dari komputer ke kertas"],
+      ["Mengubah sinyal digital menjadi sinyal analog dan sebaliknya"],
+      ["Menyimpan data cadangan saat listrik padam"],
+      ["Memproses data grafis agar tampil di monitor"],
+      ["b"],
+      ["Modem (Modulator Demodulator) bertugas mengubah sinyal digital dari komputer menjadi sinyal analog agar bisa dikirim melalui jaringan, dan mengubah sinyal analog yang diterima kembali menjadi sinyal digital — inilah yang memungkinkan komputer terhubung ke internet. Pelajari : Sub Materi 1 (Hardware) : Bagian 4.5"]
+    ],
+    [
+      ["Sebuah siswa sedang mengerjakan tugas menggunakan laptop. Tiba-tiba laptop terasa sangat lambat saat membuka banyak aplikasi sekaligus, padahal kapasitas penyimpanan masih sangat lega. Komponen hardware yang paling mungkin perlu ditingkatkan adalah..."],
+      ["Harddisk"],
+      ["RAM"],
+      ["Monitor"],
+      ["Printer"],
+      ["b"],
+      ["Ketika komputer terasa lambat saat membuka banyak aplikasi sekaligus, itu bukan masalah storage (penyimpanan), melainkan masalah RAM. RAM berfungsi menyimpan data sementara dari semua aplikasi yang sedang berjalan — semakin banyak aplikasi dibuka, semakin besar RAM yang dibutuhkan. Pelajari : Sub Materi 1 (Hardware) : Bagian 4.2"]
+    ],
+    [
+      ["Seorang siswa mengetik tugas menggunakan keyboard, lalu data diproses oleh prosesor dan disimpan sementara di RAM. Setelah selesai, tugas disimpan ke flashdisk lalu dicetak menggunakan printer. Urutan kategori hardware yang benar adalah..."],
+      ["Output → Proses → Input → Penyimpanan"],
+      ["Penyimpanan → Output → Input → Proses"],
+      ["Input → Proses → Penyimpanan → Output"],
+      ["Proses → Input → Output → Penyimpanan"],
+      ["c"],
+      ["Dalam sistem komputer, hardware bekerja mengikuti alur yang runtut: data dimasukkan melalui perangkat Input, lalu diolah oleh perangkat Proses (CPU & RAM), kemudian disimpan ke perangkat Storage, dan akhirnya hasil ditampilkan melalui perangkat Output. Pelajari : Sub Materi 1 (Hardware) : Bagian 5"]
+    ]
+  ]
+}

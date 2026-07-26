@@ -1,0 +1,96 @@
+{
+  "c2array": true,
+  "size": [10, 7, 1],
+  "data": [
+    [
+      ["Berikut ini yang merupakan ciri khas dari software adalah..."],
+      ["Memiliki bentuk fisik yang dapat disentuh"],
+      ["Tidak memiliki wujud fisik dan hanya tampak di layar"],
+      ["Selalu berada di luar komputer"],
+      ["Tidak membutuhkan proses instalasi"],
+      ["b"],
+      ["Software berbeda dengan hardware karena tidak memiliki wujud fisik — kamu tidak bisa memegang atau menyentuhnya. Software hanya bisa dilihat tampilannya melalui layar monitor saat dijalankan. Pelajari : Sub Materi 2 (Software) : Bagian 2"]
+    ],
+    [
+      ["Perangkat lunak yang pertama kali berjalan saat komputer dinyalakan dan bertugas mengelola seluruh hardware adalah..."],
+      ["Aplikasi"],
+      ["Bahasa Pemrograman"],
+      ["Sistem Operasi"],
+      ["Browser"],
+      ["c"],
+      ["Sistem Operasi (OS) adalah perangkat lunak paling mendasar yang pertama kali berjalan saat komputer dinyalakan. OS bertugas menjadi jembatan antara pengguna, aplikasi, dan hardware — tanpa OS, komputer tidak bisa dioperasikan sama sekali. Pelajari : Sub Materi 2 (Software) : Bagian 4.1"]
+    ],
+    [
+      ["Manakah pasangan berikut yang termasuk contoh Sistem Operasi?"],
+      ["Python dan Java"],
+      ["Windows dan MacOS"],
+      ["Microsoft Word dan Excel"],
+      ["Photoshop dan CorelDraw"],
+      ["b"],
+      ["Sistem Operasi adalah software yang mengelola seluruh hardware dan menjalankan aplikasi di atasnya. Contoh sistem operasi yang populer antara lain Windows (Microsoft) dan MacOS (Apple) — keduanya bukan aplikasi maupun bahasa pemrograman. Pelajari : Sub Materi 2 (Software) : Bagian 4.1"]
+    ],
+    [
+      ["Seorang programmer ingin membuat aplikasi Android. Bahasa pemrograman yang umum digunakan untuk tujuan tersebut adalah..."],
+      ["Swift"],
+      ["Java"],
+      ["PHP"],
+      ["HTML"],
+      ["b"],
+      ["Setiap bahasa pemrograman memiliki keunggulan dan kegunaan yang berbeda. Java adalah bahasa pemrograman yang paling umum digunakan untuk mengembangkan aplikasi Android karena kemampuannya yang lintas platform dan didukung penuh oleh ekosistem Android. Pelajari : Sub Materi 2 (Software) : Bagian 4.2"]
+    ],
+    [
+      ["Aplikasi yang digunakan untuk membuat slide presentasi adalah..."],
+      ["Microsoft Excel"],
+      ["Adobe Photoshop"],
+      ["Microsoft PowerPoint"],
+      ["Google Chrome"],
+      ["c"],
+      ["Setiap aplikasi dirancang untuk fungsi yang spesifik. Microsoft PowerPoint adalah aplikasi yang khusus dirancang untuk membuat dan menyajikan slide presentasi — berbeda dengan Excel untuk pengolahan angka atau Chrome untuk browsing internet. Pelajari : Sub Materi 2 (Software) : Bagian 4.3"]
+    ],
+    [
+      ["Software yang kode sumbernya terbuka dan dapat diubah serta didistribusikan ulang secara gratis oleh siapa saja disebut..."],
+      ["Freeware"],
+      ["Shareware"],
+      ["Open Source"],
+      ["Commercial Software"],
+      ["c"],
+      ["Open Source adalah jenis software yang kode sumbernya dibuka untuk umum sehingga siapa saja bisa melihat, mengubah, dan mendistribusikannya kembali secara gratis. Ini berbeda dengan Freeware yang hanya gratis digunakan tetapi kode sumbernya tidak dibuka. Pelajari : Sub Materi 2 (Software) : Bagian 5"]
+    ],
+    [
+      ["Sebuah software yang menyamar sebagai program berguna, namun diam-diam merusak sistem komputer saat dijalankan, disebut..."],
+      ["Worm"],
+      ["Trojan"],
+      ["Adware"],
+      ["Firmware"],
+      ["b"],
+      ["Trojan adalah jenis malware yang berbahaya karena menyamar sebagai program yang tampak berguna atau aman, namun saat dijalankan diam-diam merusak atau mengambil alih sistem komputer korban — berbeda dengan Worm yang menyebar sendiri melalui jaringan. Pelajari : Sub Materi 2 (Software) : Bagian 5"]
+    ],
+    [
+      ["Software yang secara diam-diam memata-matai aktivitas pengguna dan mencuri data pribadi seperti kata sandi disebut..."],
+      ["Spyware"],
+      ["Adware"],
+      ["Shareware"],
+      ["Freeware"],
+      ["a"],
+      ["Spyware adalah software berbahaya yang bekerja secara tersembunyi untuk memata-matai aktivitas pengguna, termasuk mencuri kata sandi, data pribadi, dan riwayat browsing — lalu mengirimkannya ke pihak ketiga tanpa sepengetahuan korban. Pelajari : Sub Materi 2 (Software) : Bagian 5"]
+    ],
+    [
+      ["Seorang siswa mengunduh aplikasi edit foto gratis dari situs tidak resmi. Setelah diinstal, komputernya sering menampilkan iklan tiba-tiba dan akun media sosialnya diakses orang lain tanpa izin. Jenis software yang kemungkinan menyerang komputer tersebut adalah..."],
+      ["Freeware dan Shareware"],
+      ["Adware dan Spyware"],
+      ["Firmware dan Open Source"],
+      ["Sistem Operasi dan Aplikasi"],
+      ["b"],
+      ["Kemunculan iklan tiba-tiba di layar adalah ciri khas Adware, sedangkan akun yang diakses tanpa izin menunjukkan adanya pencurian data yang merupakan ciri khas Spyware. Kedua jenis malware ini bisa menyerang secara bersamaan, terutama dari software yang diunduh dari situs tidak resmi. Pelajari : Sub Materi 2 (Software) : Bagian 5"]
+    ],
+    [
+      ["Perhatikan pernyataan berikut:\n\n'Sebuah hardware canggih dengan spesifikasi tinggi tetap tidak akan bisa dioperasikan jika tidak terpasang perangkat lunak yang sesuai, dan sebaliknya software secanggih apa pun tidak akan berjalan tanpa hardware yang mendukung.'\n\nPernyataan tersebut paling tepat menggambarkan konsep..."],
+      ["Sistem operasi sebagai satu-satunya elemen penting dalam komputer"],
+      ["Software lebih penting dibandingkan hardware dalam sistem komputer"],
+      ["Hardware, software, dan brainware saling bergantung dan tidak dapat berdiri sendiri"],
+      ["Hardware hanya berfungsi jika terhubung dengan jaringan internet"],
+      ["c"],
+      ["Hardware dan software tidak bisa bekerja sendiri-sendiri — keduanya saling membutuhkan dan juga membutuhkan brainware sebagai pengoperasinya. Inilah konsep dasar sistem komputer: ketiga elemen (hardware, software, brainware) harus ada dan bekerja sama agar komputer berfungsi secara optimal. Pelajari : Sub Materi 2 (Software) : Bagian 6"]
+    ]
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "c2array": true,
+  "size": [10, 7, 1],
+  "data": [
+    [
+      ["Istilah yang digunakan untuk menyebut manusia atau pengguna yang mengoperasikan sistem komputer disebut..."],
+      ["Hardware"],
+      ["Software"],
+      ["Brainware"],
+      ["Firmware"],
+      ["c"],
+      ["Brainware adalah istilah dalam sistem komputer yang merujuk pada manusia atau pengguna yang mengoperasikan dan mengendalikan komputer. Tanpa brainware, hardware dan software tidak akan pernah bisa berjalan karena tidak ada yang memberi perintah. Pelajari : Sub Materi 3 (Brainware) : Bagian 1"]
+    ],
+    [
+      ["Mengapa brainware dikatakan sebagai elemen yang paling penting dalam sistem komputer?"],
+      ["Karena brainware memiliki bentuk fisik paling besar"],
+      ["Karena brainware adalah satu-satunya elemen yang dapat berpikir dan memberi perintah"],
+      ["Karena brainware tidak membutuhkan hardware maupun software"],
+      ["Karena brainware adalah bagian dari hardware"],
+      ["b"],
+      ["Dari ketiga elemen sistem komputer, brainware adalah satu-satunya yang memiliki kemampuan berpikir dan mengambil keputusan. Hardware dan software hanya bisa bekerja sesuai perintah yang diberikan — mereka tidak bisa berinisiatif sendiri tanpa brainware. Pelajari : Sub Materi 3 (Brainware) : Bagian 2"]
+    ],
+    [
+      ["Seseorang yang bertugas menulis dan mengembangkan kode program menggunakan bahasa pemrograman disebut..."],
+      ["Operator"],
+      ["End User"],
+      ["Sistem Analis"],
+      ["Programmer"],
+      ["d"],
+      ["Programmer adalah orang yang bertugas menulis, membuat, dan mengembangkan kode program menggunakan bahasa pemrograman. Mereka yang 'membangun' program secara langsung — berbeda dengan sistem analis yang merancang, atau operator yang hanya menjalankan program. Pelajari : Sub Materi 3 (Brainware) : Bagian 3.1"]
+    ],
+    [
+      ["Tugas utama seorang Sistem Analis dalam sistem komputer adalah..."],
+      ["Menjalankan program sesuai prosedur kerja"],
+      ["Merancang dan menganalisis kebutuhan sistem sebelum dibuat oleh programmer"],
+      ["Menggunakan komputer untuk keperluan sehari-hari"],
+      ["Menulis kode program secara langsung"],
+      ["b"],
+      ["Sistem Analis bertugas merancang dan menganalisis kebutuhan sistem sebelum program dibuat. Mereka menjadi jembatan antara kebutuhan pengguna dan tim programmer — ibarat arsitek yang membuat denah sebelum tukang bangunan mulai bekerja. Pelajari : Sub Materi 3 (Brainware) : Bagian 3.2"]
+    ],
+    [
+      ["Seorang kasir di sebuah minimarket menjalankan aplikasi kasir setiap hari untuk mencatat transaksi, namun ia tidak pernah membuat atau mengubah program tersebut. Berdasarkan perannya, kasir tersebut termasuk jenis brainware..."],
+      ["Programmer"],
+      ["Sistem Analis"],
+      ["Operator"],
+      ["End User"],
+      ["c"],
+      ["Operator adalah brainware yang bertugas menjalankan program atau sistem komputer sesuai prosedur yang telah ditentukan, namun tidak terlibat dalam pembuatan program tersebut. Kasir yang menjalankan aplikasi kasir setiap hari sesuai SOP adalah contoh tepat dari peran operator. Pelajari : Sub Materi 3 (Brainware) : Bagian 3.3"]
+    ],
+    [
+      ["Berikut ini yang termasuk contoh etika dasar penggunaan komputer yang baik adalah..."],
+      ["Menggunakan software bajakan agar lebih hemat"],
+      ["Membagikan password ke teman agar mudah diakses bersama"],
+      ["Menggunakan software yang legal dan resmi"],
+      ["Menyebarkan informasi tanpa memeriksa kebenarannya"],
+      ["c"],
+      ["Salah satu etika dasar brainware adalah selalu menggunakan software yang legal dan resmi. Menggunakan software bajakan melanggar hak cipta dan berisiko membahayakan perangkat karena rentan terhadap malware yang disematkan di dalamnya. Pelajari : Sub Materi 3 (Brainware) : Bagian 5.1"]
+    ],
+    [
+      ["Seorang siswa SMK ditugaskan membuat website sederhana. Sebelum menulis kode, ia terlebih dahulu membuat alur kerja dan menentukan fitur yang dibutuhkan. Pada tahap ini siswa tersebut sedang berperan sebagai..."],
+      ["Operator, karena sedang menjalankan sistem"],
+      ["End User, karena hanya menggunakan komputer biasa"],
+      ["Sistem Analis, karena sedang merancang kebutuhan dan alur sistem"],
+      ["Programmer, karena sudah menulis kode program"],
+      ["c"],
+      ["Saat seseorang menganalisis kebutuhan dan merancang alur kerja sistem sebelum proses coding dimulai, ia sedang menjalankan peran sebagai Sistem Analis — bukan Programmer. Programmer baru berperan setelah rancangan selesai dibuat dan siap untuk dikembangkan menjadi kode program. Pelajari : Sub Materi 3 (Brainware) : Bagian 3.2"]
+    ],
+    [
+      ["Seorang karyawan mengunduh software bajakan dari situs tidak resmi lalu menginstalnya di komputer kantor. Beberapa hari kemudian komputer terkena virus dan data perusahaan hilang. Pelanggaran etika brainware yang dilakukan adalah..."],
+      ["Hanya melanggar privasi orang lain"],
+      ["Hanya menggunakan software ilegal tanpa pelanggaran lainnya"],
+      ["Menggunakan software ilegal dan lalai menjaga keamanan data perusahaan"],
+      ["Tidak melakukan pelanggaran karena software tersebut gratis"],
+      ["c"],
+      ["Dalam kasus ini terjadi dua pelanggaran etika sekaligus: pertama, menggunakan software bajakan (ilegal) yang melanggar hak cipta, dan kedua, lalai menjaga keamanan data perusahaan dengan menginstal software dari sumber tidak resmi yang mengakibatkan data penting hilang. Pelajari : Sub Materi 3 (Brainware) : Bagian 5"]
+    ],
+    [
+      ["Sebuah perusahaan teknologi mengembangkan aplikasi baru. Tim A menganalisis kebutuhan dan merancang sistem, Tim B menulis kode program, Tim C menjalankan aplikasi setiap hari untuk memasukkan data, dan pelanggan menggunakan aplikasi tersebut. Urutan jenis brainware yang benar adalah..."],
+      ["Programmer – Sistem Analis – Operator – End User"],
+      ["Sistem Analis – Programmer – Operator – End User"],
+      ["Operator – Sistem Analis – Programmer – End User"],
+      ["End User – Operator – Programmer – Sistem Analis"],
+      ["b"],
+      ["Dalam pengembangan sistem, urutan peran brainware selalu dimulai dari Sistem Analis (merancang kebutuhan), kemudian Programmer (menulis kode), lalu Operator (menjalankan sistem sehari-hari), dan akhirnya End User (menggunakan sistem untuk kebutuhan pribadi). Pelajari : Sub Materi 3 (Brainware) : Bagian 3"]
+    ],
+    [
+      ["Perhatikan pernyataan berikut:\n\n'Sebuah perusahaan memiliki komputer dengan hardware tercanggih dan software paling mutakhir. Namun, karena karyawannya tidak memiliki kemampuan mengoperasikan sistem tersebut, teknologi tersebut tidak dapat dimanfaatkan secara maksimal.'\n\nPernyataan tersebut menunjukkan bahwa..."],
+      ["Hardware dan software adalah elemen yang paling menentukan keberhasilan sistem komputer"],
+      ["Brainware tidak memiliki pengaruh terhadap kinerja hardware dan software"],
+      ["Secanggih apa pun hardware dan software, keberhasilan sistem komputer tetap bergantung pada kualitas brainware yang mengoperasikannya"],
+      ["Perusahaan sebaiknya mengganti seluruh karyawannya dengan sistem otomatis"],
+      ["c"],
+      ["Hardware dan software sehebat apapun tidak akan memberikan hasil maksimal jika brainware yang mengoperasikannya tidak memiliki kemampuan yang memadai. Kualitas dan keahlian brainware sangat menentukan seberapa efektif teknologi dapat dimanfaatkan. Pelajari : Sub Materi 3 (Brainware) : Bagian 6"]
+    ]
+  ]
+}
